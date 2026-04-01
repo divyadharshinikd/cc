@@ -1,0 +1,175 @@
+:root {
+  --bg: #f9fafb;
+  --card: #ffffff;
+  --text: #111827;
+  --subtext: #6b7280;
+  --primary: #22c55e;
+  --border: #e5e7eb;
+}
+
+body.dark {
+  --bg: #020617;
+  --card: #0f172a;
+  --text: #f1f5f9;
+  --subtext: #94a3b8;
+  --border: #1e293b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+  transition: 0.2s ease;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  border-bottom: 1px solid var(--border);
+  background: var(--card);
+}
+
+.navbar h1 {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.theme-btn {
+  background: var(--border);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Layout */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* Upload Box */
+.upload-box {
+  background: var(--card);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  margin-bottom: 40px;
+}
+
+.upload-box h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.upload-box input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+/* File */
+.file-upload input {
+  display: none;
+}
+
+.file-upload {
+  display: block;
+  padding: 14px;
+  background: var(--border);
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.file-upload:hover {
+  background: var(--primary);
+  color: white;
+}
+
+#fileName {
+  font-size: 13px;
+  color: var(--subtext);
+  margin: 10px 0;
+}
+
+/* Button */
+.upload-btn {
+  width: 100%;
+  padding: 14px;
+  background: var(--primary);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.upload-btn:hover {
+  transform: scale(1.03);
+}
+
+/* Notes */
+.notes-section h2 {
+  margin-bottom: 20px;
+}
+
+.folder {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.file {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.file:hover {
+  background: var(--border);
+}
+
+/* Menu */
+.menu-btn {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.menu {
+  position: fixed;
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  padding: 8px;
+  display: none;
+  min-width: 180px;
+}
+
+.menu button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.menu button:hover {
+  background: var(--border);
+}
